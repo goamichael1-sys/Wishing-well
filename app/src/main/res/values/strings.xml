@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">Well Helper</string>
-    <string name="accessibility_service_description">Steers the bucket and dodges rocks in Wishing Well using touch gestures.</string>
+    <string name="a11y_desc">Swipes the screen to steer the bucket in Wishing Well.</string>
 </resources>

@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- rope -->
+    <path android:fillColor="#7A5230" android:pathData="M53,14h2v24h-2z" />
+    <!-- gem + coin peeking out of the bucket -->
+    <path android:fillColor="#2ECC71" android:pathData="M40,44 L45,35 L55,35 L60,44 Z" />
+    <path android:fillColor="#FFD54F" android:pathData="M58,44 a7,7 0 1,1 14,0 z" />
+    <!-- bucket -->
+    <path android:fillColor="#9C6B3A" android:pathData="M32,44 L76,44 L70,82 L38,82 Z" />
+    <path android:fillColor="#D5DAE0" android:pathData="M33,52 L75,52 L74.3,58 L33.7,58 Z" />
+    <path android:fillColor="#D5DAE0" android:pathData="M36,70 L72,70 L71.3,76 L36.7,76 Z" />
+</vector>
