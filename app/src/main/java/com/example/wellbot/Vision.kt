@@ -61,6 +61,8 @@ object Vision {
         val botCut = (h * 0.90f).toInt()
         val m0 = (h * 0.25f).toInt()
         val m1 = (h * 0.85f).toInt()
+        val ovX = (w * 0.70f).toInt()   // overlay button zone (top-right) is ignored
+        val ovY = (h * 0.28f).toInt()
         var brown = 0
         var brownTotal = 0
 
@@ -79,6 +81,7 @@ object Vision {
                     if (r > g && g * 10 >= b * 9 && sat in 0.15f..0.6f && mx in 64..166) brown++
                 }
                 if (y < topCut || y >= botCut) continue
+                if (x >= ovX && y < ovY) continue
                 if (sat < 0.14f && mx in 90..191) {
                     rock[i] = true
                 } else if (sat > 0.45f) {
